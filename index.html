@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RentTrust – Smart Rental Relationship & Transparency Platform</title>
+  <meta name="description" content="RentTrust: find rentals, sign digitally, track rent, raise complaints and inspect property with AI-assisted transparency." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" /> 
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container nav">
+      <a href="#/home" class="brand">
+        <span class="brand-mark">RT</span>
+        <span class="brand-text">Rent<b>Trust</b></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#/listings">Find Rentals</a>
+        <a href="#/listings?type=Apartment">Apartments</a>
+        <a href="#/listings?furnishing=Furnished">Furnished</a>
+        <a href="#/home">How it works</a>
+      </nav>
+      <div class="nav-actions" id="navActions"></div>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand light"><span class="brand-mark">RT</span><span class="brand-text">Rent<b>Trust</b></span></div>
+        <p>Organise every stage of your rental journey in one transparent place.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="#/listings">Rentals</a>
+        <a href="#/listings?type=Villa">Villas</a>
+        <a href="#/home">How it works</a>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <a href="#/login">Login</a>
+        <a href="#/register">Create account</a>
+      </div>
+      <div>
+        <h4>Trust</h4>
+        <p>AI results are suggestions only. Every extracted term requires your verification.</p>
+      </div>
+    </div>
+    <div class="container copy">© 2026 RentTrust · Final-year project prototype</div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <div class="modal-wrap" id="modal" hidden></div>
+
+   <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
